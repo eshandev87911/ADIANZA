@@ -28,7 +28,7 @@ def open_image(prompt):
             print(f"Unable to open {image_path}")     # Handle case where file doesn't exist or fails to open
 
 # Set the HuggingFace model endpoint URL
-API_URL = "https://api-inference.huggingface.co/models/stabilityai/stable-diffusion-xl-base-1.0"
+API_URL = "https://api-inference.huggingface.co/models/stabilityai/sdxl-turbo"
 
 # Retrieve API key from .env file and prepare headers
 headers = {

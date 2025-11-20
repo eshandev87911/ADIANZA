@@ -77,7 +77,7 @@ def ChatBot(Query):
         
         # Call the Groq API with the full conversation and real-time info
         completion = client.chat.completions.create(
-            model="llama3-70b-8192",  # Specify the model to use
+            model="llama3-70b-8192-instruct",  # Specify the model to use
             messages=SystemChatBot + [{"role": "system", "content": RealtimeInformation()}] + messages,
             max_tokens=1024,          # Limit the number of response tokens
             temperature=0.7,          # Controls creativity of the response

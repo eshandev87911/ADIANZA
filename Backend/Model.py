@@ -56,7 +56,7 @@ def FirstLayerDMM(prompt: str = "test"):
 
     # Start a streaming chat with Cohere using the specified preamble and chat history
     stream = co.chat_stream(
-        model='command-r-plus',           # Use command-r-plus model
+        model="c4ai-aya-23",           # Use command-r-plus model
         message=prompt,                   # User's current input
         temperature=0.7,                  # Response creativity level
         chat_history=ChatHistory,         # Contextual chat history to help model classify better
